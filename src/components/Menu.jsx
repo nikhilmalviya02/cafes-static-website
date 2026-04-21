@@ -11,42 +11,42 @@ const Menu = ({ darkMode }) => {
         name: 'Espresso',
         description: 'Rich and bold single shot of pure espresso',
         price: '$3.50',
-        image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Espresso.png'
       },
       {
         id: 2,
         name: 'Cappuccino',
         description: 'Espresso with steamed milk foam',
         price: '$4.50',
-        image: 'https://images.unsplash.com/photo-1572442388296-5d9388d0cd14?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Cappuccino.png'
       },
       {
         id: 3,
         name: 'Latte',
         description: 'Smooth espresso with steamed milk',
         price: '$5.00',
-        image: 'https://images.unsplash.com/photo-1564903479260-61e736e4cdfa?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Latte.png'
       },
       {
         id: 4,
         name: 'Americano',
         description: 'Espresso with hot water',
         price: '$3.75',
-        image: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Americano.png'
       },
       {
         id: 5,
         name: 'Mocha',
         description: 'Espresso with chocolate and steamed milk',
         price: '$5.50',
-        image: 'https://images.unsplash.com/photo-1531414879668-756c5d1151cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Mocha.png'
       },
       {
         id: 6,
         name: 'Caramel Macchiato',
         description: 'Espresso, vanilla, steamed milk, caramel',
         price: '$6.00',
-        image: 'https://images.unsplash.com/photo-1564890369478-c89ca6d9cda9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'
+        image: '/Caramel Macchiato.png'
       }
     ],
     snacks: [
