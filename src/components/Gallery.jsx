@@ -13,49 +13,49 @@ const Gallery = ({ darkMode }) => {
     },
     {
       id: 2,
-      src: 'https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Barista making coffee.png',
       alt: 'Barista making coffee',
       category: 'coffee'
     },
     {
       id: 3,
-      src: 'https://images.unsplash.com/photo-1511920183357-f4b6d2ca5d49?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Latte art close-up.png',
       alt: 'Latte art close-up',
       category: 'coffee'
     },
     {
       id: 4,
-      src: 'https://images.unsplash.com/photo-1525610553991-801750519b60?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Cafe exterior with outdoor seating.png',
       alt: 'Cafe exterior with outdoor seating',
       category: 'exterior'
     },
     {
       id: 5,
-      src: 'https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Freshly baked pastries.png',
       alt: 'Freshly baked pastries',
       category: 'food'
     },
     {
       id: 6,
-      src: 'https://images.unsplash.com/photo-1445116572660-236099ec97a0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Coffee beans and equipment.png',
       alt: 'Coffee beans and equipment',
       category: 'coffee'
     },
     {
       id: 7,
-      src: 'https://images.unsplash.com/photo-1559925393-8be209ec38d4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/People enjoying coffee.png',
       alt: 'People enjoying coffee',
       category: 'people'
     },
     {
       id: 8,
-      src: 'https://images.unsplash.com/photo-1572442388296-5d9388d0cd14?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Cappuccino with foam art.png',
       alt: 'Cappuccino with foam art',
       category: 'coffee'
     },
     {
       id: 9,
-      src: 'https://images.unsplash.com/photo-1498807842215-35db7fd15c85?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80',
+      src: '/Cafe workspace area.png',
       alt: 'Cafe workspace area',
       category: 'interior'
     }
